@@ -1,5 +1,9 @@
 # Scalable Web Application with ALB and Auto Scaling
 
+## Architecture Diagram
+
+![Architecture](project1.drawio.png)
+
 ## Project Description
 
 This project demonstrates a production-grade scalable web application architecture on AWS using EC2 instances deployed inside a highly available and secure VPC architecture across multiple Availability Zones.
